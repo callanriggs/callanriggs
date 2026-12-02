@@ -6,5 +6,6 @@ I'm a data engineer in San Francisco, originally from Australia.
 - **[Tweeter](https://github.com/callanriggs/tweeter)**: an iOS app that identifies birds from their calls, using a neural network trained on 38 species
 
 ### Get in touch
-📫 callan.riggs1@gmail.com
 💼 [LinkedIn](https://www.linkedin.com/in/your-linkedin-handle)
+
+📫 callan.riggs1@gmail.com
